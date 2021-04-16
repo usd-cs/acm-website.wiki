@@ -1,5 +1,11 @@
-# Career Info
+# Home Page Info
 Related links/info
 
-# Student Info
+# Events Page Info
 More links/info
+
+# Resources Page Info
+
+# Explore Page Info
+
+#Entertainment Page Info
