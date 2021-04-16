@@ -8,4 +8,4 @@ More links/info
 
 # Explore Page Info
 
-#Entertainment Page Info
+# Entertainment Page Info
