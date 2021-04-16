@@ -14,10 +14,48 @@ Armin Rostami - Outreach Chair
 Michael Thomas - Outreach Chair  
 
 # Events Page Info
-More links/info
+Upcoming:  
+Scheduling Tips & Tricks for CS Majors  
+04/20/21 1:00pm PST  
+Zoom ID: 930 4061 8856  
+  
+Past:  
+Gaming Industry Speaker Event  
+04/06/21 1:00pm PST  
+Zoom ID: 930 4061 8856   
+
 
 # Resources Page Info
+About the Computer Science Major  
+
+Career Resources  
+Resume Templates(need link)  
+[USD Career Page](https://www.sandiego.edu/careers/)  
+[Elizabeth's Career Videos](https://www.youtube.com/watch?v=TTk23-6ndU4&list=PLtC9ViuckBDcnMic-B-i0TY13-AQrlqNr)  
+
+General Advice From Students  
+
+Class Advice  
 
 # Explore Page Info
+Tutorials  
+Find for machine learning and web development  
+
+Common Technical Interview Questions  
+
+Local Companies  
+
 
 # Entertainment Page Info
+Videos  
+[Elizabeth's Youtube Channel](https://www.youtube.com/channel/UCClgNovRVir-tTOIcJwjgIg)  
+[Back to Back SWE](https://www.youtube.com/channel/UCmJz2DV1a3yfgrR7GqRtUUA)  
+[Linus Tech Tips](https://www.youtube.com/user/LinusTechTips)  
+[Keep on Coding](https://www.youtube.com/user/samtheman2002)  
+[Bukola](https://www.youtube.com/channel/UC-bFgwL_kFKLZA60AiB-CCQ)  
+
+Tech News Outlet  
+[The Verge](https://www.theverge.com/)  
+
+Tech Podcasts  
+[How I Built This with Guy Raz](https://www.npr.org/podcasts/510313/how-i-built-this)
