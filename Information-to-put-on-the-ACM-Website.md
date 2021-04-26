@@ -30,6 +30,8 @@ About the Computer Science Major
 
 Career Resources  
 [Resume Template](https://catcher.sandiego.edu/items/careers/tcg-resume-guide-samples.pdf)   
+[Computer Science Sample Resume](https://www.sandiego.edu/careers/documents/torero-career-guide/Sample%20Computer%20Science%20Resume.pdf)  
+[Engineering Sample Resume](https://www.sandiego.edu/careers/documents/torero-career-guide/Sample%20Engineering%20Resumes.pdf)  
 [USD Career Page](https://www.sandiego.edu/careers/)  
 [Elizabeth's Career Videos](https://www.youtube.com/watch?v=TTk23-6ndU4&list=PLtC9ViuckBDcnMic-B-i0TY13-AQrlqNr)  
 
