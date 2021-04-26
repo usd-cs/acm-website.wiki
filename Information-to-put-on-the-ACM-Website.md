@@ -29,7 +29,7 @@ Zoom ID: 930 4061 8856
 About the Computer Science Major  
 
 Career Resources  
-[Resume Templates](nhttps://catcher.sandiego.edu/items/careers/tcg-resume-guide-samples.pdf)  
+[Resume Template](https://catcher.sandiego.edu/items/careers/tcg-resume-guide-samples.pdf) 
 [USD Career Page](https://www.sandiego.edu/careers/)  
 [Elizabeth's Career Videos](https://www.youtube.com/watch?v=TTk23-6ndU4&list=PLtC9ViuckBDcnMic-B-i0TY13-AQrlqNr)  
 
